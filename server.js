@@ -9,7 +9,7 @@ const openai = new OpenAI({
     apiKey: process.env.OPENAI_API_KEY,
 });
 // Initialize Ethers.js provider
-const provider = new ethers.providers.JsonRpcProvider(process.env.ETHEREUM_RPC_URL);
+// const provider = new ethers.providers.JsonRpcProvider(process.env.ETHEREUM_RPC_URL);
 
 const app = express()
 app.use(cors());
